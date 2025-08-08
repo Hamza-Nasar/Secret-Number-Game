@@ -1,0 +1,85 @@
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    background: var(--container-bg);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    transition: background 0.3s;
+}
+
+input {
+    padding: 10px;
+    width: 80%;
+    margin-bottom: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    transition: background 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+
+body.light {
+    --bg-color: #5b9256;
+    --container-bg: rgb(249, 181, 255);
+    --text-color: #1d04ff;
+    --border-color: #ff0202;
+    --input-bg: #83f8c1;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+body.light button {
+    background-color: #4CAF50;
+}
+
+body.light #themeToggle {
+    background-color: #050d38;
+    color: #efff13;
+}
+
+
+body.dark {
+    --bg-color: #050d38;
+    --container-bg: #044621;
+    --text-color: #d0ff00;
+    --border-color: #444;
+    --input-bg: #2c2c2c;
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+body.dark button {
+    background-color: #2196F3;
+}
+
+body.dark #themeToggle {
+    background-color: #efff13;
+    color: #050d38;
+}
