@@ -18,7 +18,7 @@ function checkGuess() {
         result.style.color = "green";
     } else {
         result.textContent = "❌ Wrong guess! Try again.";
-        result.style.color = "orange";
+        result.style.color = "#3bfc00";
     }
 }
 
