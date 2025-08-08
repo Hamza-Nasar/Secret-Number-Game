@@ -9,16 +9,16 @@ function checkGuess() {
 
     if (guess === "") {
         result.textContent = "Please enter a number!";
-        result.style.color = "red";
+        result.style.color = "#0da3a3";
     } else if (isNaN(guess)) {
         result.textContent = "Invalid input. Enter a valid number!";
         result.style.color = "red";
     } else if (Number(guess) === secretNumber) {
         result.textContent = "🎉 Correct! You win.";
-        result.style.color = "green";
+        result.style.color = "#3bfc00";
     } else {
         result.textContent = "❌ Wrong guess! Try again.";
-        result.style.color = "#3bfc00";
+        result.style.color = " rgba(231, 35, 35, 1)";
     }
 }
 
